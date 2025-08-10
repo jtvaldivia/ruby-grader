@@ -2,11 +2,14 @@ PATH
   remote: .
   specs:
     ruby_test_student_grader (0.1.0)
+      csv (>= 3.2)
 
 GEM
   remote: https://rubygems.org/
   specs:
     ast (2.4.3)
+    bigdecimal (3.2.2)
+    csv (3.3.5)
     date (3.4.1)
     erb (5.0.2)
     io-console (0.8.1)
@@ -17,13 +20,19 @@ GEM
     json (2.13.2)
     language_server-protocol (3.17.0.5)
     lint_roller (1.1.0)
+    matrix (0.4.3)
     minitest (5.25.5)
     parallel (1.27.0)
     parser (3.3.9.0)
       ast (~> 2.4.1)
       racc
+    pdf-core (0.10.0)
     pp (0.6.2)
       prettyprint
+    prawn (2.5.0)
+      matrix (~> 0.4)
+      pdf-core (~> 0.10.0)
+      ttfunk (~> 1.8)
     prettyprint (0.2.0)
     prism (1.4.0)
     psych (5.2.6)
@@ -54,6 +63,8 @@ GEM
       prism (~> 1.4)
     ruby-progressbar (1.13.0)
     stringio (3.1.7)
+    ttfunk (1.8.0)
+      bigdecimal (~> 3.1)
     unicode-display_width (3.1.4)
       unicode-emoji (~> 4.0, >= 4.0.4)
     unicode-emoji (4.0.4)
@@ -64,9 +75,10 @@ PLATFORMS
 
 DEPENDENCIES
   irb
-  minitest (~> 5.16)
-  rake (~> 13.0)
-  rubocop (~> 1.21)
+  minitest (~> 5.16, >= 5.16)
+  prawn (>= 2.5)
+  rake (~> 13.0, >= 13.0)
+  rubocop (~> 1.21, >= 1.21)
   ruby_test_student_grader!
 
 BUNDLED WITH
